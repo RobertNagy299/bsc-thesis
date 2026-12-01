@@ -1,0 +1,3 @@
+INIT
+
+SELECT * FROM users WHERE id > 999900;
